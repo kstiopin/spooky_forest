@@ -34,7 +34,7 @@
         "minecraft:biome_filter": {
           "test": "has_biome_tag",
           "operator": "==",
-          "value": "overworld"
+          "value": "spooky_forest"
         }
       }
     ]
