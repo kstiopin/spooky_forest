@@ -91,6 +91,9 @@
       },
       "minecraft:behavior.random_look_around": {
         "priority": 8
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/forest_wraith.json"
       }
     }
   }
