@@ -1,0 +1,18 @@
+{
+  "entity_sounds": {
+    "entities": {
+      "spooky:forest_wraith": {
+        "volume": 1.0,
+        "pitch": [
+          0.7,
+          0.9
+        ],
+        "events": {
+          "ambient": "mob.vex.ambient",
+          "hurt": "mob.vex.hurt",
+          "death": "mob.vex.death"
+        }
+      }
+    }
+  }
+}

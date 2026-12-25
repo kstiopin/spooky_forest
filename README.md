@@ -12,6 +12,13 @@ Targets Bedrock 1.26.0 or later. No experimental toggles needed.
 Existing chunks do not change, so use a new world (or unexplored land) after editing generation.
 Turn on the content log (Settings > Creator) to see JSON errors.
 
+## Mobs
+
+`spooky:forest_wraith` is a hostile ghost that spawns on the surface in low light.
+Summon one with `/summon spooky:forest_wraith`.
+Stats are in `behavior_pack/entities/`, spawn rate in `behavior_pack/spawn_rules/`,
+and looks in the resource pack (`textures/`, `models/`, `animations/`).
+
 ## Layout
 
 | Path | What to change there |
@@ -19,7 +26,7 @@ Turn on the content log (Settings > Creator) to see JSON errors.
 | `behavior_pack/biomes/` | Ground blocks, climate, where the biome appears |
 | `behavior_pack/features/` | What gets placed: tree, dead bush, mushroom, cobweb, jack o'lantern |
 | `behavior_pack/feature_rules/` | How often each feature is placed |
-| `resource_pack/biomes/` | Sky, grass, leaf and water colors, sounds |
+| `resource_pack/biomes/` | Sky, grass and leaf colors, sounds |
 | `resource_pack/fogs/` | Fog color and distance |
 
 ## Tuning
