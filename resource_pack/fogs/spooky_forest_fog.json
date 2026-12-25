@@ -1,0 +1,22 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "spooky:fog_spooky_forest"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 5.0,
+        "fog_end": 60.0,
+        "fog_color": "#4b4458",
+        "render_distance_type": "fixed"
+      },
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 20.0,
+        "fog_color": "#2f3b2a",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}

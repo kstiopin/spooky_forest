@@ -1,0 +1,41 @@
+# Spooky Forest
+
+A Minecraft Bedrock add-on that adds the `spooky:spooky_forest` biome.
+Targets Bedrock 1.26.0 or later. No experimental toggles needed.
+
+## Try it
+
+1. Run `powershell -ExecutionPolicy Bypass -File .\deploy.ps1`
+2. Create a **new** world with cheats on, and activate both Spooky Forest packs.
+3. Run `/locate biome spooky:spooky_forest`, then teleport there.
+
+Existing chunks do not change, so use a new world (or unexplored land) after editing generation.
+Turn on the content log (Settings > Creator) to see JSON errors.
+
+## Layout
+
+| Path | What to change there |
+|---|---|
+| `behavior_pack/biomes/` | Ground blocks, climate, where the biome appears |
+| `behavior_pack/features/` | What gets placed: tree, dead bush, mushroom, cobweb, jack o'lantern |
+| `behavior_pack/feature_rules/` | How often each feature is placed |
+| `resource_pack/biomes/` | Sky, grass, leaf and water colors, sounds |
+| `resource_pack/fogs/` | Fog color and distance |
+
+## Tuning
+
+In `minecraft:replace_biomes`:
+- `amount` (up to 1.0): how much of the target biomes is replaced.
+- `noise_frequency_scale` (up to 100): higher gives smaller, more frequent patches.
+
+## Differences from the Microsoft tutorial
+
+- Uses `minecraft:replace_biomes` instead of `minecraft:overworld_generation_rules`.
+- Uses `minecraft:surface_builder` instead of `minecraft:surface_parameters`.
+- Client biome is `resource_pack/biomes/*.client_biome.json`, and fog is set there.
+
+## References
+
+- https://learn.microsoft.com/en-us/minecraft/creator/documents/biomes/biomeoverview
+- https://learn.microsoft.com/en-us/minecraft/creator/documents/biomes/custombiometutorial
+- https://wiki.bedrock.dev/world-generation/biomes

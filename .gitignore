@@ -1,0 +1,5 @@
+dist/
+*.mcaddon
+*.mcpack
+Thumbs.db
+.DS_Store
