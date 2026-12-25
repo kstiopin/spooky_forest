@@ -2,3 +2,5 @@ pack.name=Spooky Forest (Resources)
 pack.description=Adds the Spooky Forest biome
 entity.spooky:forest_wraith.name=Forest Wraith
 item.spawn_egg.entity.spooky:forest_wraith.name=Forest Wraith Spawn Egg
+entity.spooky:vampire.name=Vampire
+item.spawn_egg.entity.spooky:vampire.name=Vampire Spawn Egg

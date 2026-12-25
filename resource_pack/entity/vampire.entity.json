@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "spooky:vampire",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/vampire"
+      },
+      "geometry": {
+        "default": "geometry.spooky.vampire"
+      },
+      "animations": {
+        "move": "animation.spooky.vampire.move"
+      },
+      "scripts": {
+        "animate": [
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.spooky.vampire"
+      ],
+      "spawn_egg": {
+        "base_color": "#111014",
+        "overlay_color": "#a3101c"
+      }
+    }
+  }
+}

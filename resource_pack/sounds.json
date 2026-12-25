@@ -12,6 +12,17 @@
           "hurt": "mob.vex.hurt",
           "death": "mob.vex.death"
         }
+      },
+      "spooky:vampire": {
+        "volume": 1.0,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "hurt": "mob.vex.hurt",
+          "death": "mob.bat.death"
+        }
       }
     }
   }

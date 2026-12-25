@@ -19,6 +19,10 @@ Summon one with `/summon spooky:forest_wraith`.
 Stats are in `behavior_pack/entities/`, spawn rate in `behavior_pack/spawn_rules/`,
 and looks in the resource pack (`textures/`, `models/`, `animations/`).
 
+`spooky:vampire` lives in overworld caves. It bursts into bats to dodge attacks and
+to appear behind players, and heals when it bites. Tune its skills at the top of
+`behavior_pack/scripts/main.js`.
+
 ## Layout
 
 | Path | What to change there |
