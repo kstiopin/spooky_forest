@@ -3,3 +3,4 @@ dist/
 *.mcpack
 Thumbs.db
 .DS_Store
+.idea

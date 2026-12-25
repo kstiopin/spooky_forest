@@ -1,5 +1,5 @@
 {
-  "format_version": "1.26.0",
+  "format_version": "1.21.110",
   "minecraft:biome": {
     "description": {
       "identifier": "spooky:spooky_forest"
@@ -29,12 +29,12 @@
           {
             "dimension": "minecraft:overworld",
             "targets": [
-              "roofed_forest",
-              "forest",
-              "taiga"
+              "minecraft:roofed_forest",
+              "minecraft:forest",
+              "minecraft:taiga"
             ],
-            "amount": 0.4,
-            "noise_frequency_scale": 1.0
+            "amount": 0.5,
+            "noise_frequency_scale": 25
           }
         ]
       },
@@ -45,6 +45,9 @@
           "forest",
           "spooky_forest"
         ]
+      },
+      "minecraft:overworld_height": {
+        "noise_type": "default"
       }
     }
   }
