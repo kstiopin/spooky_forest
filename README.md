@@ -27,9 +27,18 @@ Wraith variants:
 
 | Mob | Spawns | On hit |
 |---|---|---|
-| `spooky:forest_wraith` | Spooky Forest, dark | damage |
+| `spooky:forest_wraith` | Spooky Forest, dark | weakness |
 | `spooky:day_wraith` | Spooky Forest, daylight | weakness |
 | `spooky:chill_wraith` | cold and frozen biomes, dark | slowness |
+
+`spooky:necromancer` is a rare mini-boss in Spooky Forest. It fires wither bolts, raises
+skeletons, curses players with darkness, blasts back anyone close, and sacrifices its
+minions to heal. Tune it at the top of `behavior_pack/scripts/necromancer.js`.
+
+## Items
+
+`spooky:bone_staff` drops from the Necromancer. Use it to fire a wither bolt.
+It lasts 100 casts and is repaired with bones on an anvil.
 
 ## Layout
 

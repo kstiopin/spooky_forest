@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.110",
+  "minecraft:item": {
+    "description": {
+      "identifier": "spooky:bone_staff",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "spooky_bone_staff",
+      "minecraft:display_name": {
+        "value": "item.spooky:bone_staff"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": 100
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "minecraft:bone"
+            ],
+            "repair_amount": 10
+          }
+        ]
+      },
+      "minecraft:cooldown": {
+        "category": "spooky_bone_staff",
+        "duration": 1.5
+      }
+    }
+  }
+}

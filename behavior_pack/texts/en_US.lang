@@ -8,3 +8,6 @@ entity.spooky:day_wraith.name=Daylight Wraith
 item.spawn_egg.entity.spooky:day_wraith.name=Daylight Wraith Spawn Egg
 entity.spooky:chill_wraith.name=Chill Wraith
 item.spawn_egg.entity.spooky:chill_wraith.name=Chill Wraith Spawn Egg
+entity.spooky:necromancer.name=Necromancer
+item.spawn_egg.entity.spooky:necromancer.name=Necromancer Spawn Egg
+item.spooky:bone_staff=Bone Staff

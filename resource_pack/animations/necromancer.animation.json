@@ -1,0 +1,77 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.spooky.necromancer.idle": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "query.target_x_rotation",
+            "query.target_y_rotation",
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            0,
+            0,
+            "-6 - math.sin(query.life_time * 70) * 4"
+          ]
+        }
+      }
+    },
+    "animation.spooky.necromancer.cast": {
+      "animation_length": 1.0,
+      "bones": {
+        "leftArm": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.25": [
+              -160,
+              0,
+              -20
+            ],
+            "0.75": [
+              -160,
+              0,
+              -20
+            ],
+            "1.0": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.25": [
+              -60,
+              0,
+              0
+            ],
+            "0.75": [
+              -60,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

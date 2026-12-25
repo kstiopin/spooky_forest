@@ -1,4 +1,6 @@
 import { world, system, GameMode } from "@minecraft/server";
+import "./necromancer.js";
+import "./bone_staff.js";
 
 const VAMPIRE = "spooky:vampire";
 

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "spooky:necromancer",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/necromancer"
+      },
+      "geometry": {
+        "default": "geometry.spooky.necromancer"
+      },
+      "animations": {
+        "idle": "animation.spooky.necromancer.idle"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.spooky.necromancer"
+      ],
+      "spawn_egg": {
+        "base_color": "#24103a",
+        "overlay_color": "#5dff6a"
+      }
+    }
+  }
+}

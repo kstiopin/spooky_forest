@@ -47,6 +47,18 @@
           "hurt": "mob.vex.hurt",
           "death": "mob.vex.death"
         }
+      },
+      "spooky:necromancer": {
+        "volume": 1.0,
+        "pitch": [
+          0.6,
+          0.7
+        ],
+        "events": {
+          "ambient": "mob.evocation_illager.ambient",
+          "hurt": "mob.evocation_illager.hurt",
+          "death": "mob.wither.death"
+        }
       }
     }
   }
