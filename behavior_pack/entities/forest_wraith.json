@@ -39,7 +39,9 @@
         "is_pushable_by_piston": true
       },
       "minecraft:attack": {
-        "damage": 4
+        "damage": 4,
+        "effect_name": "weakness",
+        "effect_duration": 6
       },
       "minecraft:burns_in_daylight": {},
       "minecraft:despawn": {

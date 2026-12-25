@@ -23,6 +23,30 @@
           "hurt": "mob.vex.hurt",
           "death": "mob.bat.death"
         }
+      },
+      "spooky:day_wraith": {
+        "volume": 1.0,
+        "pitch": [
+          1.0,
+          1.2
+        ],
+        "events": {
+          "ambient": "mob.vex.ambient",
+          "hurt": "mob.vex.hurt",
+          "death": "mob.vex.death"
+        }
+      },
+      "spooky:chill_wraith": {
+        "volume": 1.0,
+        "pitch": [
+          0.5,
+          0.7
+        ],
+        "events": {
+          "ambient": "mob.vex.ambient",
+          "hurt": "mob.vex.hurt",
+          "death": "mob.vex.death"
+        }
       }
     }
   }

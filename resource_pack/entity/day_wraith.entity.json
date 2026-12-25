@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "spooky:day_wraith",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/day_wraith"
+      },
+      "geometry": {
+        "default": "geometry.spooky.forest_wraith"
+      },
+      "animations": {
+        "float": "animation.spooky.forest_wraith.float"
+      },
+      "scripts": {
+        "animate": [
+          "float"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.spooky.forest_wraith"
+      ],
+      "spawn_egg": {
+        "base_color": "#c4bca0",
+        "overlay_color": "#ffaa28"
+      }
+    }
+  }
+}

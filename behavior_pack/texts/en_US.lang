@@ -4,3 +4,7 @@ entity.spooky:forest_wraith.name=Forest Wraith
 item.spawn_egg.entity.spooky:forest_wraith.name=Forest Wraith Spawn Egg
 entity.spooky:vampire.name=Vampire
 item.spawn_egg.entity.spooky:vampire.name=Vampire Spawn Egg
+entity.spooky:day_wraith.name=Daylight Wraith
+item.spawn_egg.entity.spooky:day_wraith.name=Daylight Wraith Spawn Egg
+entity.spooky:chill_wraith.name=Chill Wraith
+item.spawn_egg.entity.spooky:chill_wraith.name=Chill Wraith Spawn Egg

@@ -19,9 +19,17 @@ Summon one with `/summon spooky:forest_wraith`.
 Stats are in `behavior_pack/entities/`, spawn rate in `behavior_pack/spawn_rules/`,
 and looks in the resource pack (`textures/`, `models/`, `animations/`).
 
-`spooky:vampire` lives in overworld caves. It bursts into bats to dodge attacks and
+`spooky:vampire` lives in caves under Spooky Forest. It bursts into bats to dodge attacks and
 to appear behind players, and heals when it bites. Tune its skills at the top of
 `behavior_pack/scripts/main.js`.
+
+Wraith variants:
+
+| Mob | Spawns | On hit |
+|---|---|---|
+| `spooky:forest_wraith` | Spooky Forest, dark | damage |
+| `spooky:day_wraith` | Spooky Forest, daylight | weakness |
+| `spooky:chill_wraith` | cold and frozen biomes, dark | slowness |
 
 ## Layout
 
