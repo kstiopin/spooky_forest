@@ -1,0 +1,101 @@
+{
+  "format_version": "1.21.110",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "spooky:arachnid_archer",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "spawn_category": "monster"
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "arachnid_archer",
+          "arachnid",
+          "arthropod",
+          "monster",
+          "mob"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 1.2,
+        "height": 1.8
+      },
+      "minecraft:health": {
+        "value": 24,
+        "max": 24
+      },
+      "minecraft:movement": {
+        "value": 0.25
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:navigation.climb": {
+        "can_path_over_water": true
+      },
+      "minecraft:can_climb": {},
+      "minecraft:jump.static": {},
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": {}
+      },
+      "minecraft:experience_reward": {
+        "on_death": "query.last_hit_by_player ? 8 : 0"
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/arachnid_archer_loot.json"
+      },
+      "minecraft:behavior.float": {
+        "priority": 0
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 1
+      },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 2,
+        "must_see": true,
+        "within_radius": 20,
+        "entity_types": [
+          {
+            "filters": {
+              "test": "is_family",
+              "subject": "other",
+              "value": "player"
+            },
+            "max_dist": 20
+          }
+        ]
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 6,
+        "speed_multiplier": 0.8
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 7,
+        "look_distance": 8
+      },
+      "minecraft:behavior.random_look_around": {
+        "priority": 8
+      },
+      "minecraft:shooter": {
+        "def": "minecraft:arrow",
+        "sound": "bow"
+      },
+      "minecraft:behavior.ranged_attack": {
+        "priority": 3,
+        "speed_multiplier": 1.0,
+        "attack_interval": {
+          "min": 2.0,
+          "max": 3.0
+        },
+        "attack_range": {
+          "min": 0.0,
+          "max": 15.0
+        }
+      }
+    }
+  }
+}

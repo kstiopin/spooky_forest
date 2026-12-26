@@ -40,6 +40,9 @@ minions to heal. Tune it at the top of `behavior_pack/scripts/necromancer.js`.
 `spooky:bone_staff` drops from the Necromancer. Use it to fire a wither bolt.
 It lasts 100 casts and is repaired with bones on an anvil.
 
+Arachnids spawn in Spooky Forest in the dark, above and below ground.
+`spooky:arachnid_spearman` has a long reach and poisons. `spooky:arachnid_archer` shoots arrows.
+
 ## Layout
 
 | Path | What to change there |

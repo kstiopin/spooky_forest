@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "spooky:arachnid_spearman",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/arachnid_spearman"
+      },
+      "geometry": {
+        "default": "geometry.spooky.arachnid_spearman"
+      },
+      "animations": {
+        "move": "animation.spooky.arachnid_spearman.move"
+      },
+      "scripts": {
+        "animate": [
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.spooky.arachnid_spearman"
+      ],
+      "spawn_egg": {
+        "base_color": "#1a181c",
+        "overlay_color": "#be141e"
+      }
+    }
+  }
+}

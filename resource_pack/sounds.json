@@ -59,6 +59,30 @@
           "hurt": "mob.evocation_illager.hurt",
           "death": "mob.wither.death"
         }
+      },
+      "spooky:arachnid_spearman": {
+        "volume": 1.0,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "ambient": "mob.spider.say",
+          "hurt": "mob.spider.say",
+          "death": "mob.spider.death"
+        }
+      },
+      "spooky:arachnid_archer": {
+        "volume": 1.0,
+        "pitch": [
+          0.6,
+          0.8
+        ],
+        "events": {
+          "ambient": "mob.spider.say",
+          "hurt": "mob.spider.say",
+          "death": "mob.spider.death"
+        }
       }
     }
   }

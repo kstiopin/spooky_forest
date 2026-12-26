@@ -11,3 +11,7 @@ item.spawn_egg.entity.spooky:chill_wraith.name=Chill Wraith Spawn Egg
 entity.spooky:necromancer.name=Necromancer
 item.spawn_egg.entity.spooky:necromancer.name=Necromancer Spawn Egg
 item.spooky:bone_staff=Bone Staff
+entity.spooky:arachnid_spearman.name=Arachnid Spearman
+item.spawn_egg.entity.spooky:arachnid_spearman.name=Arachnid Spearman Spawn Egg
+entity.spooky:arachnid_archer.name=Arachnid Archer
+item.spawn_egg.entity.spooky:arachnid_archer.name=Arachnid Archer Spawn Egg

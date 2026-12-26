@@ -1,0 +1,127 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.spooky.arachnid_archer.move": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "query.target_x_rotation",
+            "query.target_y_rotation",
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            0,
+            0,
+            5
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-70",
+            0,
+            0
+          ]
+        },
+        "leftLeg0": {
+          "rotation": [
+            0,
+            "-20 + math.sin(query.modified_distance_moved * 60 + 0) * query.modified_move_speed * 25",
+            0
+          ],
+          "position": [
+            0,
+            "math.max(0, math.sin(query.modified_distance_moved * 60 + 0)) * query.modified_move_speed * 2",
+            0
+          ]
+        },
+        "leftLeg1": {
+          "rotation": [
+            0,
+            "-7 + math.sin(query.modified_distance_moved * 60 + 180) * query.modified_move_speed * 25",
+            0
+          ],
+          "position": [
+            0,
+            "math.max(0, math.sin(query.modified_distance_moved * 60 + 180)) * query.modified_move_speed * 2",
+            0
+          ]
+        },
+        "leftLeg2": {
+          "rotation": [
+            0,
+            "7 + math.sin(query.modified_distance_moved * 60 + 0) * query.modified_move_speed * 25",
+            0
+          ],
+          "position": [
+            0,
+            "math.max(0, math.sin(query.modified_distance_moved * 60 + 0)) * query.modified_move_speed * 2",
+            0
+          ]
+        },
+        "leftLeg3": {
+          "rotation": [
+            0,
+            "20 + math.sin(query.modified_distance_moved * 60 + 180) * query.modified_move_speed * 25",
+            0
+          ],
+          "position": [
+            0,
+            "math.max(0, math.sin(query.modified_distance_moved * 60 + 180)) * query.modified_move_speed * 2",
+            0
+          ]
+        },
+        "rightLeg0": {
+          "rotation": [
+            0,
+            "20 + math.sin(query.modified_distance_moved * 60 + 180) * query.modified_move_speed * 25",
+            0
+          ],
+          "position": [
+            0,
+            "math.max(0, math.sin(query.modified_distance_moved * 60 + 180)) * query.modified_move_speed * 2",
+            0
+          ]
+        },
+        "rightLeg1": {
+          "rotation": [
+            0,
+            "7 + math.sin(query.modified_distance_moved * 60 + 360) * query.modified_move_speed * 25",
+            0
+          ],
+          "position": [
+            0,
+            "math.max(0, math.sin(query.modified_distance_moved * 60 + 360)) * query.modified_move_speed * 2",
+            0
+          ]
+        },
+        "rightLeg2": {
+          "rotation": [
+            0,
+            "-7 + math.sin(query.modified_distance_moved * 60 + 180) * query.modified_move_speed * 25",
+            0
+          ],
+          "position": [
+            0,
+            "math.max(0, math.sin(query.modified_distance_moved * 60 + 180)) * query.modified_move_speed * 2",
+            0
+          ]
+        },
+        "rightLeg3": {
+          "rotation": [
+            0,
+            "-20 + math.sin(query.modified_distance_moved * 60 + 360) * query.modified_move_speed * 25",
+            0
+          ],
+          "position": [
+            0,
+            "math.max(0, math.sin(query.modified_distance_moved * 60 + 360)) * query.modified_move_speed * 2",
+            0
+          ]
+        }
+      }
+    }
+  }
+}
