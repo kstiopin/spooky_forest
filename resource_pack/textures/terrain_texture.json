@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "spooky_forest",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "spooky_necro_altar": {
+      "textures": "textures/blocks/necro_altar"
+    }
+  }
+}

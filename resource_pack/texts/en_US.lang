@@ -15,3 +15,4 @@ entity.spooky:arachnid_spearman.name=Arachnid Spearman
 item.spawn_egg.entity.spooky:arachnid_spearman.name=Arachnid Spearman Spawn Egg
 entity.spooky:arachnid_archer.name=Arachnid Archer
 item.spawn_egg.entity.spooky:arachnid_archer.name=Arachnid Archer Spawn Egg
+tile.spooky:necro_altar.name=Necromancer Altar

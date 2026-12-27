@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:structure_set": {
+    "description": {
+      "identifier": "spooky:cursed_fortress"
+    },
+    "placement": {
+      "type": "minecraft:random_spread",
+      "salt": 1803117,
+      "separation": 8,
+      "spacing": 24,
+      "spread_type": "linear"
+    },
+    "structures": [
+      {
+        "structure": "spooky:cursed_fortress",
+        "weight": 1
+      }
+    ]
+  }
+}

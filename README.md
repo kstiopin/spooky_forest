@@ -43,6 +43,12 @@ It lasts 100 casts and is repaired with bones on an anvil.
 Arachnids spawn in Spooky Forest in the dark, above and below ground.
 `spooky:arachnid_spearman` has a long reach and poisons. `spooky:arachnid_archer` shoots arrows.
 
+## Cursed Fortress
+
+`spooky:cursed_fortress` generates in Spooky Forest with three loot chests. Walking near
+its altar wakes a Necromancer, once per fortress. Find one with
+`/locate structure spooky:cursed_fortress`.
+
 ## Layout
 
 | Path | What to change there |
